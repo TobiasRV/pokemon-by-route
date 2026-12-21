@@ -30,7 +30,7 @@ Abrir: `http://localhost:3000`
 
 ## Publicar en GitHub Pages
 
-El flujo `.github/workflows/pages.yml` verifica el JavaScript y ejecuta las pruebas antes de publicar únicamente el contenido de `public/`. Se ejecuta con cada push a `main` y también se puede iniciar manualmente. No requiere instalar dependencias ni guardar tokens en el proyecto.
+El flujo `.github/workflows/pages.yml` verifica el JavaScript y ejecuta las pruebas antes de publicar únicamente el contenido de `public/`. Actualiza la rama `gh-pages`, configurada como origen de Pages desde la raíz. Se ejecuta con cada push a `main` y también se puede iniciar manualmente. No requiere instalar dependencias ni guardar tokens en el proyecto.
 
 El sitio está en [TobiasRV.github.io/pokemon-by-route](https://tobiasrv.github.io/pokemon-by-route/). Revisá los despliegues en [GitHub Actions](https://github.com/TobiasRV/pokemon-by-route/actions/workflows/pages.yml). Para repetir uno, elegí **Run workflow** sobre `main`.
 

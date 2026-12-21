@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  test:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -26,20 +26,27 @@ jobs:
         run: |
           node --check public/app.js
           node --test
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: public
 
-  deploy:
-    needs: build
+  publish:
+    needs: test
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
+      contents: write
       pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Publicar el sitio
-        id: deployment
-        uses: actions/deploy-pages@v5
+      - uses: actions/checkout@v7
+      - name: Actualizar gh-pages con el contenido de public
+        run: |
+          git fetch origin gh-pages
+          if [ "$(git rev-parse HEAD:public)" != "$(git rev-parse 'FETCH_HEAD^{tree}')" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            commit=$(git commit-tree HEAD:public -p FETCH_HEAD -m "Publicar $GITHUB_SHA")
+            git push origin "$commit:refs/heads/gh-pages"
+          fi
+      # Los pushes con GITHUB_TOKEN no disparan el despliegue de Pages por sí solos.
+      - name: Solicitar la publicación de gh-pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
