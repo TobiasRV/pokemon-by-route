@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="sea" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#b9dced"/>
+      <stop offset="100%" stop-color="#9fcbe3"/>
+    </linearGradient>
+    <linearGradient id="land" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#dcecc8"/>
+      <stop offset="100%" stop-color="#c7dbac"/>
+    </linearGradient>
+    <filter id="shadow" x="-2%" y="-2%" width="104%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#6a7a5a" flood-opacity="0.25"/>
+    </filter>
+    <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#9ab08a" opacity="0.25"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sea)"/>
+  <g opacity="0.25" fill="none" stroke="#7aaec8" stroke-width="2">
+    <path d="M0 120 C 120 100, 240 140, 360 120 S 600 100, 720 120 S 960 140, 1200 120"/>
+    <path d="M0 260 C 120 240, 240 280, 360 260 S 600 240, 720 260 S 960 280, 1200 260"/>
+    <path d="M0 420 C 120 400, 240 440, 360 420 S 600 400, 720 420 S 960 440, 1200 420"/>
+    <path d="M0 580 C 120 560, 240 600, 360 580 S 600 560, 720 580 S 960 600, 1200 580"/>
+    <path d="M0 740 C 120 720, 240 760, 360 740 S 600 720, 720 740 S 960 760, 1200 740"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path fill="url(#land)" stroke="#93a87f" stroke-width="4" d="M210 120 L980 120 L1020 170 L1020 720 L900 780 L760 780 L700 820 L420 820 L360 760 L260 760 L210 700 L170 620 L170 260 Z"/>
+  </g>
+  <path fill="url(#dots)" d="M210 120 L980 120 L1020 170 L1020 720 L900 780 L760 780 L700 820 L420 820 L360 760 L260 760 L210 700 L170 620 L170 260 Z" opacity="0.8"/>
+  <g fill="none" stroke="#8ea07c" stroke-width="3" opacity="0.7">
+    <path d="M520 180 L520 760"/>
+    <path d="M360 420 L860 420"/>
+    <path d="M860 300 L860 640"/>
+    <path d="M360 300 L860 300"/>
+    <path d="M360 640 L860 640"/>
+  </g>
+  <g fill="#a9c08f" stroke="#879a72" stroke-width="2" opacity="0.9">
+    <ellipse cx="430" cy="760" rx="70" ry="38"/>
+    <ellipse cx="640" cy="770" rx="55" ry="30"/>
+    <ellipse cx="970" cy="520" rx="35" ry="26"/>
+  </g>
+  <g font-family="Trebuchet MS, Verdana, sans-serif" fill="#5e6a54" text-anchor="middle">
+    <text x="600" y="86" font-size="42" font-weight="700" fill="#56708a">KANTO</text>
+    <text x="600" y="455" font-size="24" opacity="0.45">Region Map</text>
+  </g>
+</svg>
