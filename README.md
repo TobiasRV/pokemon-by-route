@@ -32,20 +32,7 @@ Abrir: `http://localhost:3000`
 
 El flujo `.github/workflows/pages.yml` verifica el JavaScript y ejecuta las pruebas antes de publicar únicamente el contenido de `public/`. Se ejecuta con cada push a `main` y también se puede iniciar manualmente. No requiere instalar dependencias ni guardar tokens en el proyecto.
 
-1. Creá un [repositorio vacío en GitHub](https://github.com/new) llamado `pokemon-by-route`. Para usar GitHub Free, elegí visibilidad pública. Esto hace visibles también el código y los archivos del repositorio.
-2. En **Settings → Pages → Build and deployment → Source**, elegí **GitHub Actions**. Si GitHub todavía no ofrece esta opción, hacelo después del primer push y volvé a ejecutar el flujo.
-3. Desde la raíz del proyecto, reemplazá los valores de ejemplo por tu nombre, tu correo de GitHub (puede ser el privado de tipo `noreply`) y tu usuario. Los dos primeros comandos configuran la identidad solo en este repositorio.
-
-```sh
-git config user.name "TU NOMBRE"
-git config user.email "TU CORREO"
-git remote add origin https://github.com/TU-USUARIO/pokemon-by-route.git
-git add .
-git commit -m "Preparar Pokémon por Ruta para GitHub Pages"
-git push -u origin main
-```
-
-4. En **Actions → Publicar en GitHub Pages**, revisá el resultado del despliegue. Para repetirlo, elegí **Run workflow** sobre `main`. La URL habitual es `https://TU-USUARIO.github.io/pokemon-by-route/`.
+El sitio está en [TobiasRV.github.io/pokemon-by-route](https://tobiasrv.github.io/pokemon-by-route/). Revisá los despliegues en [GitHub Actions](https://github.com/TobiasRV/pokemon-by-route/actions/workflows/pages.yml). Para repetir uno, elegí **Run workflow** sobre `main`.
 
 Para publicar cambios posteriores, hacé commit y push a `main`. Mantené las referencias del sitio relativas al directorio de la página. La función `imagePath` adapta las rutas `/images/` de los JSON tanto en la raíz de un servidor como en un subdirectorio.
 
