@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="sea" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#b9dced"/>
+      <stop offset="100%" stop-color="#9fcbe3"/>
+    </linearGradient>
+    <linearGradient id="land" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#deebca"/>
+      <stop offset="100%" stop-color="#c9dbad"/>
+    </linearGradient>
+    <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#9ab08a" opacity="0.25"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sea)"/>
+  <g opacity="0.25" fill="none" stroke="#7aaec8" stroke-width="2">
+    <path d="M0 150 C 150 130, 300 170, 450 150 S 750 130, 900 150 S 1050 170, 1200 150"/>
+    <path d="M0 350 C 150 330, 300 370, 450 350 S 750 330, 900 350 S 1050 370, 1200 350"/>
+    <path d="M0 550 C 150 530, 300 570, 450 550 S 750 530, 900 550 S 1050 570, 1200 550"/>
+    <path d="M0 750 C 150 730, 300 770, 450 750 S 750 730, 900 750 S 1050 770, 1200 750"/>
+  </g>
+  <g>
+    <path fill="url(#land)" stroke="#93a87f" stroke-width="4" d="M180 150 L1020 150 L1060 220 L1030 700 L900 780 L300 780 L170 680 L140 260 Z"/>
+    <path fill="url(#dots)" d="M180 150 L1020 150 L1060 220 L1030 700 L900 780 L300 780 L170 680 L140 260 Z" opacity="0.8"/>
+  </g>
+  <g font-family="Trebuchet MS, Verdana, sans-serif" fill="#5e6a54" text-anchor="middle">
+    <text x="600" y="460" font-size="28" opacity="0.45">Mapa de región</text>
+  </g>
+</svg>

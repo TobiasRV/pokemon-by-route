@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="./images/icons/pikachu.png" />
+  <title>Pokémon por Ruta</title>
+  <link rel="stylesheet" href="./styles.css?v=13" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="pokeball" aria-hidden="true"></div>
+        <div>
+          <h1>Pokémon por Ruta</h1>
+          <p class="subtitle">Explorá regiones, elegí una ruta y mirá qué Pokémon aparecen</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="layout choosing-region">
+      <aside class="sidebar panel">
+        <div class="panel-section">
+          <label class="field-label" for="region-select">Región</label>
+          <select id="region-select" class="select" autocomplete="off">
+            <option value="">Cargando regiones...</option>
+          </select>
+          <div id="region-options" aria-label="Regiones disponibles"></div>
+        </div>
+
+        <div class="panel-section">
+          <label class="field-label" for="location-search">Buscar ruta / zona</label>
+          <input id="location-search" class="input" type="search" placeholder="Ej: Route 1, Viridian Forest..." />
+        </div>
+
+        <div class="panel-section panel-section-grow">
+          <div class="section-head">
+            <span class="field-label">Ubicaciones</span>
+            <span id="location-count" class="muted small"></span>
+          </div>
+          <div id="location-list" class="location-list">
+            <div class="empty-state small">Seleccioná una región para ver sus rutas.</div>
+          </div>
+        </div>
+      </aside>
+
+      <section class="content">
+        <div class="map-panel panel">
+          <div class="panel-header">
+            <div>
+              <h2 id="map-title">Mapa de la región</h2>
+              <p id="map-subtitle" class="muted">Hacé click en una zona del mapa o elegila desde la lista.</p>
+            </div>
+            <div class="map-controls">
+              <label class="field-label inline" for="gen-select">Generación</label>
+              <select id="gen-select" class="select select-small" disabled>
+                <option value="">—</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="map-wrap" id="map-wrap">
+            <div class="map-zoom" id="map-zoom" role="group" aria-label="Zoom del mapa" hidden>
+              <button type="button" id="zoom-out" aria-label="Alejar" title="Alejar (−)">−</button>
+              <output id="zoom-level">100%</output>
+              <button type="button" id="zoom-in" aria-label="Acercar" title="Acercar (+)">+</button>
+              <button type="button" id="zoom-reset" title="Restablecer zoom (0)">Restablecer</button>
+              <span class="muted small">Usá la rueda del mouse o dos dedos para ampliar. Arrastrá para moverte.</span>
+            </div>
+            <div id="map-canvas" class="map-canvas" tabindex="0" role="group" aria-label="Mapa interactivo" aria-keyshortcuts="+ - 0">
+              <div class="map-placeholder">
+                <div class="map-placeholder-inner">
+                  <div class="compass" aria-hidden="true">
+                    <span>N</span>
+                  </div>
+                  <p>Elegí una región para cargar su mapa</p>
+                  <p class="muted small">Las zonas clickeables se posicionan sobre el mapa por región.</p>
+                </div>
+              </div>
+            </div>
+            <div id="map-tooltip" class="map-tooltip" hidden></div>
+          </div>
+          <div class="map-legend">
+            <span class="legend-item"><span class="dot dot-route"></span> Ruta / zona</span>
+            <span class="legend-item"><span class="dot dot-selected"></span> Seleccionada</span>
+            <span class="legend-item muted small">Tip: también podés usar la lista de la izquierda</span>
+          </div>
+        </div>
+
+        <div class="results-panel panel">
+          <div class="panel-header results-header">
+            <div>
+              <h2 id="results-title">Pokémon de la zona</h2>
+              <p id="results-subtitle" class="muted">Seleccioná una ruta para ver los encuentros.</p>
+            </div>
+            <div id="results-meta" class="results-meta"></div>
+          </div>
+
+          <div id="results-content" class="results-content">
+            <div class="empty-state">
+              <div class="empty-icon">🗺️</div>
+              <h3>Ninguna ruta seleccionada</h3>
+              <p class="muted">Hacé click en una ruta del mapa o en la lista para cargar los Pokémon disponibles, su nivel y probabilidad.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Sitio estático local. Fuente original de los datos: Pokémon Database (pokemondb.net).</span>
+    </footer>
+  </div>
+
+  <script src="./app.js?v=14" type="module"></script>
+</body>
+</html>

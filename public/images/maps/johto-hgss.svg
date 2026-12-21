@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="538" height="371" viewBox="0 0 538 371">
+  <title>Johto</title>
+  <defs>
+    <linearGradient id="town" x2="0" y2="1">
+      <stop stop-color="#ff7281"/><stop offset=".49" stop-color="#f35165"/>
+      <stop offset=".5" stop-color="#b73553"/><stop offset="1" stop-color="#972e4a"/>
+    </linearGradient>
+    <linearGradient id="park" x2="0" y2="1">
+      <stop stop-color="#92dfac"/><stop offset="1" stop-color="#59b987"/>
+    </linearGradient>
+    <path id="bay" d="M-10 332 Q19 331 41 318 Q62 305 87 295 Q101 286 96 263 C88 241 94 218 78 200 Q71 186 43 185 L-10 186 V166 L38 166 Q100 165 126 195 Q137 205 154 211 Q166 219 172 237 L190 250 Q194 271 176 283 Q160 301 191 313 L243 340 Q265 351 283 330 Q300 312 311 284 Q317 267 329 267 Q344 266 365 286 Q387 306 403 289 Q417 274 433 278 Q450 289 467 279 Q499 260 548 259 V381 H-10Z"/>
+    <g id="pine">
+      <path fill="#875639" d="M-2 0H2V7H-2Z"/>
+      <path fill="#39956f" stroke="#337d5d" stroke-width="1.4" d="M-9 0Q-9-5-5-9Q0-19 5-9Q9-5 9 0Q6 5 0 5Q-6 5-9 0Z"/>
+      <path fill="#65ba84" d="M-6-4Q0-18 5-6Q2-2-6-4"/>
+    </g>
+    <g id="gold">
+      <path fill="#875639" d="M-2 0H2V7H-2Z"/>
+      <path fill="#e87425" stroke="#aa5c28" stroke-width="1.6" d="M-10 0Q-10-3-6-6Q0-20 6-6Q10-3 10 0Q9 4 0 4Q-9 4-10 0Z"/>
+      <path fill="#ffb835" d="M-7-4Q0-19 7-4Q0 1-7-4"/>
+      <path stroke="#ffdd65" stroke-width="1.5" stroke-linecap="round" d="M-2-7L0-9"/>
+    </g>
+    <g id="peak" stroke-linejoin="round">
+      <path fill="#8b8885" stroke="#5a5555" stroke-width="2" d="M-26 0L-15-16L-10-12L-2-27Q0-31 3-27L12-12L17-17L27 0Z"/>
+      <path fill="#dddeda" d="M-10-10L0-28L12-9L5-13L2-10L-3-16Z"/>
+      <path fill="#696768" d="M0-6L5-13L13-8L18-14L25-1H-13L-6-10Z"/>
+    </g>
+    <g id="hill">
+      <path fill="#99704e" stroke="#79573f" stroke-width="2" d="M-19 0Q-16-20 0-21Q16-20 19 0Z"/>
+      <path fill="#ddb081" d="M-15-6Q0-31 15-6L7-9L3-6L-4-11Z"/>
+      <path fill="#674e3e" d="M-6 0Q0-17 6 0Z"/>
+    </g>
+    <g id="whirl" fill="none" stroke="#aae4ec" stroke-width="2.5" stroke-linecap="round">
+      <path d="M6-5C-2-13-13-2-6 5S10 4 6-2S-4-4-2 1L1 2"/>
+    </g>
+    <path id="roads" d="M40 210V268H91 M154 180V134H413V237H383V279 M321 134V68 M238 134V175 M197 244H217V175H289V196H342V279 M217 245V320H279V195 M332 279H545 M507 196H545"/>
+    <path id="sea" d="M154 181V196H134V248H92"/>
+    <g id="point">
+      <circle r="7.4" fill="url(#park)" stroke="#393941" stroke-width="3.6"/>
+      <path d="M-3-2Q-2-4 1-4" stroke="#ccf3d5" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+    </g>
+  </defs>
+  <!-- Relief and coastline -->
+  <path fill="#d99e72" d="M0 0H538V371H0Z"/>
+  <path fill="#eeb080" d="M0 0H115Q101 17 98 45T59 70 H0Z"/>
+  <path fill="#c18f6a" d="M149 0H466Q475 48 451 71T438 144Q438 181 472 199L538 215V371H0V78Q36 78 76 97Q120 112 127 63Q131 23 149 0"/>
+  <path fill="#a18059" d="M209 0H450Q467 51 438 93Q414 131 431 186Q437 211 485 222L538 230V371H0V103Q44 110 89 132Q126 146 151 102L187 27Z"/>
+  <path fill="#50ae83" d="M230 0H442Q462 44 426 91Q394 121 403 180Q408 224 449 232Q507 227 538 235V371H0V111Q69 117 102 149Q125 163 153 120L188 45Z"/>
+  <path fill="#61c193" d="M247 0H416Q461 32 402 92L364 136Q344 160 377 205Q406 245 452 244L538 241V371H84L127 193Q153 153 183 117Q202 93 200 60Z"/>
+  <path fill="#4dac81" d="M196 139Q225 117 248 132L273 196L240 262Q216 285 225 331L184 310L175 219Z"/>
+  <path fill="#a38059" d="M368 133Q381 116 390 143L399 184Q399 200 412 215L451 231Q409 225 382 217Q357 211 359 191Z"/>
+  <path fill="#d69c6a" d="M370 144Q379 128 385 149L393 193L408 215L371 203Z"/>
+  <path fill="#4bb3d1" stroke="#3799b9" stroke-width="3" d="M282 68Q286 23 328 25Q368 23 366 68Q364 96 332 94L300 90Q278 90 282 68"/>
+  <use xlink:href="#bay" fill="#50b9d9" stroke="#dfaa7d" stroke-width="17"/>
+  <use xlink:href="#bay" fill="#50b9d9" stroke="#399fbc" stroke-width="10"/>
+  <use xlink:href="#bay" fill="#50b9d9" stroke="#65c7dc" stroke-width="4"/>
+  <path fill="#42acc8" d="M0 351Q67 317 116 317Q163 318 199 355L223 371H0Z"/>
+  <use xlink:href="#whirl" x="115" y="218"/><use xlink:href="#whirl" x="150" y="235"/>
+  <use xlink:href="#whirl" x="115" y="255"/><use xlink:href="#whirl" x="121" y="277"/>
+  <use xlink:href="#hill" x="282" y="123"/><use xlink:href="#hill" transform="translate(377 166) scale(.55)"/>
+  <use xlink:href="#hill" transform="translate(345 185) scale(.6)"/><use xlink:href="#hill" transform="translate(371 224) scale(.55)"/>
+  <use xlink:href="#hill" transform="translate(264 287) scale(.77)"/>
+  <use xlink:href="#peak" x="425" y="104"/><use xlink:href="#peak" transform="translate(505 201) scale(1.65)"/>
+  <use xlink:href="#pine" x="259" y="9"/><use xlink:href="#pine" x="344" y="5"/><use xlink:href="#pine" x="377" y="14"/>
+  <use xlink:href="#pine" x="190" y="295"/><use xlink:href="#pine" x="204" y="312"/><use xlink:href="#pine" x="237" y="286"/>
+  <use xlink:href="#gold" x="234" y="49"/><use xlink:href="#gold" x="214" y="64"/><use xlink:href="#gold" x="187" y="74"/>
+  <use xlink:href="#gold" x="243" y="72"/><use xlink:href="#gold" x="227" y="85"/><use xlink:href="#gold" x="206" y="90"/><use xlink:href="#gold" x="252" y="90"/>
+  <!-- Connected routes -->
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <g stroke="#393941" stroke-width="19"><use xlink:href="#roads"/><use xlink:href="#sea"/></g>
+    <use xlink:href="#roads" stroke="#fcfaf7" stroke-width="11"/>
+    <use xlink:href="#sea" stroke="#6bb5f3" stroke-width="11"/>
+  </g>
+  <g stroke="#393941" stroke-width="4" fill="url(#park)">
+    <rect x="287" y="37" width="68" height="48" rx="8"/>
+    <rect x="110" y="151" width="27" height="27" rx="8"/>
+    <rect x="193" y="151" width="26" height="27" rx="8"/>
+    <rect x="22" y="187" width="36" height="37" rx="7"/>
+    <rect x="246" y="185" width="25" height="43" rx="6"/>
+  </g>
+  <g stroke="#393941" stroke-width="4" fill="url(#town)">
+    <rect x="81" y="225" width="24" height="45" rx="6"/>
+    <rect x="143" y="163" width="45" height="46" rx="6"/>
+    <rect x="163" y="225" width="67" height="46" rx="6"/>
+    <rect x="226" y="308" width="43" height="25" rx="6"/>
+    <rect x="204" y="100" width="47" height="46" rx="6"/>
+    <rect x="266" y="163" width="47" height="45" rx="6"/>
+    <rect x="309" y="121" width="25" height="26" rx="6"/>
+    <rect x="392" y="99" width="46" height="47" rx="6"/>
+    <rect x="309" y="266" width="44" height="26" rx="6"/>
+    <rect x="413" y="266" width="24" height="26" rx="6"/>
+  </g>
+  <use xlink:href="#point" x="34" y="212"/><use xlink:href="#point" x="34" y="274"/>
+  <use xlink:href="#point" x="133" y="257"/><use xlink:href="#point" x="175" y="196"/>
+  <use xlink:href="#point" x="175" y="237"/><use xlink:href="#point" x="175" y="258"/>
+  <use xlink:href="#point" x="217" y="320"/><use xlink:href="#point" x="258" y="320"/>
+  <use xlink:href="#point" x="279" y="299"/><use xlink:href="#point" x="299" y="175"/>
+  <use xlink:href="#point" x="342" y="196"/><use xlink:href="#point" x="383" y="237"/>
+  <use xlink:href="#point" x="404" y="155"/><use xlink:href="#point" x="424" y="113"/>
+  <use xlink:href="#point" x="217" y="113"/><use xlink:href="#point" x="238" y="113"/>
+  <use xlink:href="#point" x="279" y="134"/><use xlink:href="#point" x="508" y="196"/>
+  <use xlink:href="#point" x="466" y="279"/>
+</svg>

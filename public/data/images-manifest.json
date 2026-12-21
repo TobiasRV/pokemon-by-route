@@ -1,0 +1,96 @@
+{
+  "generatedAt": "2026-12-19T16:08:33.470Z",
+  "total": 1503,
+  "artwork": 730,
+  "icons": 763,
+  "maps": 10,
+  "skipped": 0,
+  "failed": 17,
+  "failures": [
+    {
+      "file": null,
+      "error": "HTTP 404 for [remote-url]",
+      "note": "Downloaded manually with fallback/local placeholder."
+    },
+    {
+      "file": null,
+      "error": "HTTP 404 for [remote-url]",
+      "note": "Downloaded manually with fallback/local placeholder."
+    },
+    {
+      "file": null,
+      "error": "HTTP 404 for [remote-url]",
+      "note": "Downloaded manually with fallback/local placeholder."
+    },
+    {
+      "file": null,
+      "error": "HTTP 404 for [remote-url]",
+      "note": "Downloaded manually with fallback/local placeholder."
+    },
+    {
+      "file": null,
+      "error": "HTTP 404 for [remote-url]",
+      "note": "Downloaded manually with fallback/local placeholder."
+    },
+    {
+      "file": null,
+      "error": "HTTP 404 for [remote-url]",
+      "note": "Downloaded manually with fallback/local placeholder."
+    },
+    {
+      "file": null,
+      "error": "HTTP 404 for [remote-url]",
+      "note": "Downloaded manually with fallback/local placeholder."
+    },
+    {
+      "file": null,
+      "error": "HTTP 403 for [remote-url]",
+      "note": "Downloaded manually with fallback/local placeholder."
+    },
+    {
+      "file": null,
+      "error": "HTTP 403 for [remote-url]",
+      "note": "Downloaded manually with fallback/local placeholder."
+    },
+    {
+      "file": null,
+      "error": "HTTP 403 for [remote-url]",
+      "note": "Downloaded manually with fallback/local placeholder."
+    },
+    {
+      "file": null,
+      "error": "HTTP 403 for [remote-url]",
+      "note": "Downloaded manually with fallback/local placeholder."
+    },
+    {
+      "file": null,
+      "error": "HTTP 403 for [remote-url]",
+      "note": "Downloaded manually with fallback/local placeholder."
+    },
+    {
+      "file": null,
+      "error": "HTTP 403 for [remote-url]",
+      "note": "Downloaded manually with fallback/local placeholder."
+    },
+    {
+      "file": null,
+      "error": "HTTP 403 for [remote-url]",
+      "note": "Downloaded manually with fallback/local placeholder."
+    },
+    {
+      "file": null,
+      "error": "HTTP 403 for [remote-url]",
+      "note": "Downloaded manually with fallback/local placeholder."
+    },
+    {
+      "file": null,
+      "error": "HTTP 403 for [remote-url]",
+      "note": "Downloaded manually with fallback/local placeholder."
+    },
+    {
+      "file": null,
+      "error": "HTTP 403 for [remote-url]",
+      "note": "Downloaded manually with fallback/local placeholder."
+    }
+  ]
+}
